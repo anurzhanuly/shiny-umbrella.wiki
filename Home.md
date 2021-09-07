@@ -1,4 +1,4 @@
-Welcome to the shiny-umbrella wiki! Easy array problems
+### **Easy array problems**
 
 Status | Time spent | URL to task | link to solution | Comments | Date
 ----------- | -------------- | ----- | --------- | ------- | --------
